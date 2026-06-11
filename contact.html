@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Twende Travel - Contact</title>
+    <link href="css/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Twende Travel</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="destinations.html">Destinations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="packages.html">Packages</a></li>
+                    <li class="nav-item"><a class="nav-link active fw-semibold" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header" style="background-image: url('images/hero.jpg');">
+        <div class="page-header-overlay"></div>
+        <div class="page-header-content">
+            <h1>Plan Your Trip</h1>
+            <p>Fill in the form below and our team will get back to you within 24 hours</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-12 col-lg-8">
+                    <div class="contact-card">
+                        <form>
+                            <div class="row g-3 mb-3">
+                                <div class="col-12 col-md-6">
+                                    <label class="form-label contact-label" for="fullName">Full Name</label>
+                                    <input type="text" class="form-control contact-input" id="fullName" placeholder="e.g. Jane Mwangi" required>
+                                </div>
+                                <div class="col-12 col-md-6">
+                                    <label class="form-label contact-label" for="email">Email Address</label>
+                                    <input type="email" class="form-control contact-input" id="email" placeholder="e.g. jane@email.com" required>
+                                </div>
+                            </div>
+
+                            <div class="row g-3 mb-3">
+                                <div class="col-12 col-md-6">
+                                    <label class="form-label contact-label" for="destination">Preferred Destination</label>
+                                    <select class="form-select contact-input" id="destination" required>
+                                        <option value="" disabled selected>Select a destination</option>
+                                        <option>Kenya — Maasai Mara Safari</option>
+                                        <option>Rwanda — Gorilla Trekking</option>
+                                        <option>Zanzibar — Beach Escape</option>
+                                        <option>Kenya + Rwanda + Zanzibar (Full Tour)</option>
+                                    </select>
+                                </div>
+                                <div class="col-12 col-md-6">
+                                    <label class="form-label contact-label" for="travelDate">Travel Date</label>
+                                    <input type="date" class="form-control contact-input" id="travelDate" required>
+                                </div>
+                            </div>
+
+                            <div class="mb-4">
+                                <label class="form-label contact-label" for="message">Your Message</label>
+                                <textarea class="form-control contact-input" id="message" rows="4" placeholder="Tell us about your group size, budget, or any special requests..."></textarea>
+                            </div>
+
+                            <div class="text-center">
+                                <button type="submit" class="btn btn-contact-submit">Send Enquiry</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4 align-items-start">
+                <div class="col-12 col-md-4">
+                    <h4 class="footer-brand">Twende Travel</h4>
+                    <p class="footer-tagline">
+                        Your trusted partner for unforgettable East African adventures.
+                        We make every journey safe, seamless, and memorable.
+                    </p>
+                </div>
+                <div class="col-12 col-md-4">
+                    <h6 class="footer-col-heading">Quick Links</h6>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="packages.html">Packages</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-4">
+                    <h6 class="footer-col-heading">Get In Touch</h6>
+                    <ul class="footer-contact">
+                        <li>
+                         <span class="footer-contact-icon"><i class="bi bi-whatsapp"></i></span>
+                            <div>
+                                <span class="footer-contact-label">WhatsApp / Chat</span>
+                                <a href="https://wa.me/254711351007" class="footer-contact-value">+254 711 351 007</a>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="footer-contact-icon"><i class="bi bi-envelope"></i></span>
+                            <div>
+                                <span class="footer-contact-label">Email Us</span>
+                                <a href="mailto:hello@twendetravel.com" class="footer-contact-value">info@twendetravel.com</a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Twende Travel. All rights reserved.</p>
+                <p><i>East African Experience</i></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="css/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
